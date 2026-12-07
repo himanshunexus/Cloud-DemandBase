@@ -1,0 +1,24 @@
+[project]
+name = "cloud-demandbase"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Himanshu Goswami", email = "himanshugoswami5060@gmail.com" }
+]
+requires-python = ">=3.9"
+dependencies = [
+    "boto3>=1.42.97",
+]
+
+[project.scripts]
+cloud-demandbase = "cloud_demandbase:main"
+
+[build-system]
+requires = ["uv_build>=0.13.12,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "boto3-stubs[s3]>=1.44.18",
+]
